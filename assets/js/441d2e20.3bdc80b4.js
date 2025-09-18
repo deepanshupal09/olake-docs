@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkolake_docs=self.webpackChunkolake_docs||[]).push([["1046"],{80055:function(e){e.exports=JSON.parse('{"metadata":{"permalink":"/blog","page":1,"postsPerPage":6,"totalPages":5,"totalCount":30,"nextPage":"/blog/page/2","blogDescription":"","blogTitle":"Blogs on OLake"}}')}}]);

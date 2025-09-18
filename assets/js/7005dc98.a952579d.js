@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkolake_docs=self.webpackChunkolake_docs||[]).push([["3884"],{10547:function(e){e.exports=JSON.parse('{"metadata":{"permalink":"/iceberg/page/2","page":2,"postsPerPage":6,"totalPages":2,"totalCount":11,"previousPage":"/iceberg","blogDescription":"","blogTitle":"Blogs on Apache Iceberg"}}')}}]);

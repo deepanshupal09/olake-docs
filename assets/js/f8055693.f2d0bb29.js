@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkolake_docs=self.webpackChunkolake_docs||[]).push([["2095"],{23474:function(o){o.exports=JSON.parse('{"blogBasePath":"/blog","blogTitle":"Blogs on OLake","authorsListPath":"/blog/authors"}')}}]);

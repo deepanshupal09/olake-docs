@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkolake_docs=self.webpackChunkolake_docs||[]).push([["2956"],{97914:function(e){e.exports=JSON.parse('{"blogBasePath":"/iceberg","blogTitle":"Blogs on Apache Iceberg","authorsListPath":"/iceberg/authors"}')}}]);

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkolake_docs=self.webpackChunkolake_docs||[]).push([["1381"],{84483:function(e,c,o){o.r(c),o.d(c,{DocSearchModal:function(){return a.He}});var a=o(84443)}}]);
